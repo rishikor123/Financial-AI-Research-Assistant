@@ -1,0 +1,131 @@
+[
+  {
+    "text": "Oppenheimer downgraded Goldman Sachs to Underperform from Perform, citing valuation concerns heading into the Q2 bank group preview.",
+    "vader_compound": 0.0,
+    "finance_adjustment": -1.0,
+    "combined_score": -1.0,
+    "label": "Negative",
+    "matched_finance_terms": [
+      "downgrade",
+      "downgraded",
+      "underperform"
+    ]
+  },
+  {
+    "text": "Morgan Stanley raised its price target on Goldman Sachs to $1,099 from $1,021 while keeping an Equal Weight rating.",
+    "vader_compound": 0.0,
+    "finance_adjustment": 0.0,
+    "combined_score": 0.0,
+    "label": "Neutral",
+    "matched_finance_terms": []
+  },
+  {
+    "text": "Goldman Sachs crossed more than $1 trillion in announced M&A advisory volume in the first half of 2026, the fastest pace ever recorded by an investment bank over a six-month period.",
+    "vader_compound": 0.0,
+    "finance_adjustment": 0.25,
+    "combined_score": 0.25,
+    "label": "Positive",
+    "matched_finance_terms": [
+      "record"
+    ]
+  },
+  {
+    "text": "Goldman Sachs increased its common dividend after the Federal Reserve's annual stress test confirmed large banks are well positioned for a severe recession scenario.",
+    "vader_compound": -0.6124,
+    "finance_adjustment": 0.25,
+    "combined_score": -0.36240000000000006,
+    "label": "Negative",
+    "matched_finance_terms": [
+      "well positioned"
+    ]
+  },
+  {
+    "text": "Goldman Sachs' private credit fund said investors sought to redeem roughly 3.24 percent of total shares in the second quarter, extending a streak of elevated redemption requests.",
+    "vader_compound": 0.624,
+    "finance_adjustment": -0.35,
+    "combined_score": 0.274,
+    "label": "Positive",
+    "matched_finance_terms": [
+      "redemption",
+      "redeem"
+    ]
+  },
+  {
+    "text": "An independent valuation analysis suggested Goldman Sachs shares may be overvalued by roughly 10 percent relative to an intrinsic value estimate based on excess returns on equity.",
+    "vader_compound": 0.5574,
+    "finance_adjustment": -0.3,
+    "combined_score": 0.2574,
+    "label": "Positive",
+    "matched_finance_terms": [
+      "overvalued"
+    ]
+  },
+  {
+    "text": "Goldman Sachs stock is trading near the top of its 52-week range and above its 200-day moving average.",
+    "vader_compound": 0.2023,
+    "finance_adjustment": 0.0,
+    "combined_score": 0.2023,
+    "label": "Positive",
+    "matched_finance_terms": []
+  },
+  {
+    "text": "Barclays reiterated a Buy rating on Goldman Sachs Group.",
+    "vader_compound": 0.0,
+    "finance_adjustment": 0.25,
+    "combined_score": 0.25,
+    "label": "Positive",
+    "matched_finance_terms": [
+      "buy rating"
+    ]
+  },
+  {
+    "text": "Goldman Sachs increased its share of mergers and acquisitions advisory work in Europe, the Middle East and Africa, capturing the largest share of the regional market in the first half of 2026.",
+    "vader_compound": 0.6705,
+    "finance_adjustment": 0.0,
+    "combined_score": 0.6705,
+    "label": "Positive",
+    "matched_finance_terms": []
+  },
+  {
+    "text": "Goldman Sachs reported first quarter 2026 earnings per common share of $17.55 and an annualized return on common equity of 19.8 percent.",
+    "vader_compound": 0.296,
+    "finance_adjustment": 0.0,
+    "combined_score": 0.296,
+    "label": "Positive",
+    "matched_finance_terms": []
+  },
+  {
+    "text": "Goldman Sachs and Morgan Stanley are forming separate deal teams to prevent information sharing ahead of the anticipated dueling IPOs of two major AI companies.",
+    "vader_compound": 0.4404,
+    "finance_adjustment": 0.0,
+    "combined_score": 0.4404,
+    "label": "Positive",
+    "matched_finance_terms": []
+  },
+  {
+    "text": "Hedge funds sold technology stocks at their fastest pace in weeks, according to data compiled by Goldman Sachs' prime brokerage desk.",
+    "vader_compound": 0.0,
+    "finance_adjustment": 0.0,
+    "combined_score": 0.0,
+    "label": "Neutral",
+    "matched_finance_terms": []
+  },
+  {
+    "text": "Wall Street analysts showed a mixed reaction to Goldman Sachs heading into earnings season, with some downgrades offset by other firms maintaining bullish price targets.",
+    "vader_compound": 0.0,
+    "finance_adjustment": -0.35,
+    "combined_score": -0.35,
+    "label": "Negative",
+    "matched_finance_terms": [
+      "downgrade"
+    ]
+  },
+  {
+    "text": "Goldman Sachs announced a matching $1,000 contribution to a new children's savings program for eligible children of its employees.",
+    "vader_compound": 0.0,
+    "finance_adjustment": 0.0,
+    "combined_score": 0.0,
+    "label": "Neutral",
+    "matched_finance_terms": []
+  }
+]

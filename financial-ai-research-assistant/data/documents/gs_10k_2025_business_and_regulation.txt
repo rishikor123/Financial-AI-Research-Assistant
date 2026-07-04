@@ -1,0 +1,164 @@
+SOURCE: The Goldman Sachs Group, Inc. Form 10-K for fiscal year ended December 31, 2025
+URL: https://www.sec.gov/Archives/edgar/data/886982/000088698226000091/gs-20251231.htm
+DOCUMENT TYPE: SEC Annual Report (10-K), Part I, Item 1 (Business) and Item 1A intro (Regulation)
+FILED: February 25, 2026
+
+PART I
+
+Item 1. Business
+
+Introduction
+
+Goldman Sachs is a leading global financial institution that delivers a broad range of financial services to a large and diversified client base that includes corporations, financial institutions, governments and individuals. Our purpose is to advance sustainable economic growth and financial opportunity. Our goal, reflected in our One Goldman Sachs initiative, is to deliver the full range of our services and expertise to support our clients in a more accessible, comprehensive and efficient manner, across businesses and product areas.
+
+Group Inc. is a bank holding company (BHC) and a financial holding company (FHC) regulated by the Board of Governors of the Federal Reserve System (FRB). Our U.S. depository institution subsidiary, Goldman Sachs Bank USA (GS Bank USA), is a New York State-chartered bank.
+
+Our Business Segments
+
+We manage and report our activities in three business segments: Global Banking & Markets, Asset & Wealth Management and Platform Solutions. Global Banking & Markets generates revenues from investment banking fees, including advisory, and equity and debt underwriting fees, Fixed Income, Currency and Commodities (FICC) intermediation and financing activities and Equities intermediation and financing activities, as well as relationship lending and acquisition financing (and related hedges), investing activities related to our Global Banking & Markets activities and transaction banking. Asset & Wealth Management generates revenues from management and other fees, incentive fees, private banking and lending and investments. Substantially all of the revenues in Platform Solutions are from activities related to issuing credit cards to and raising deposits from Apple Card customers and related to businesses that have been exited.
+
+Beginning with the fourth quarter of 2025, we made certain changes to our segments as we continued to narrow our strategic focus with respect to consumer-related activities within Platform Solutions.
+
+[PAGE 1 END]
+
+Global Banking & Markets
+
+Global Banking & Markets serves public and private sector clients and we seek to develop and maintain long-term relationships with a diverse global group of institutional clients, including corporations, governments, states and municipalities. We make markets and facilitate client transactions in fixed income, currency, commodity and equity products and offer market expertise on a global basis.
+
+As a market maker, we provide prices to clients globally across thousands of products in all major asset classes and markets. Our willingness to make markets, commit capital and take risk in a broad range of products is crucial to our client relationships. Market makers provide liquidity and play a critical role in price discovery, which contributes to the overall efficiency of the capital markets.
+
+Through our global sales force, we maintain relationships with our clients, receiving orders and distributing investment research, trading ideas, market information and analysis. Much of this connectivity between us and our clients is maintained on technology platforms, including Marquee, which provides institutional investors with market intelligence, risk analytics, proprietary datasets and trade execution across multiple asset classes.
+
+Our businesses are supported by our Global Investment Research business, which, as of December 2025, provided fundamental research on approximately 3,000 companies worldwide and on approximately 50 national economies, as well as on industries, currencies and commodities.
+
+[PAGE 2 END]
+
+Global Banking & Markets generates revenues from the following:
+
+Investment banking fees. We provide advisory and underwriting services and help companies raise capital to strengthen and grow their businesses. This includes Advisory (strategic advisory assignments with respect to mergers and acquisitions, divestitures, corporate defense activities, restructurings and spin-offs) and Underwriting (Equity underwriting and Debt underwriting, including acquisition financing, investment-grade and high-yield debt, and structured securities).
+
+FICC. FICC generates revenues from intermediation and financing activities, including Interest Rate Products, Credit Products, Mortgages, Currencies, and Commodities, plus FICC financing activities such as secured lending through structured mortgage and other asset-backed lending and financing through resale agreements.
+
+Equities. Equities generates revenues from intermediation and financing activities. We make markets in equity and equity-related products, including ETFs, convertible securities, options, futures and OTC derivative instruments. We are one of the leading participants in the trading and development of equity derivative instruments. Equities financing includes prime financing, which provides financing to our clients for their securities trading activities through margin loans generally collateralized by securities or cash.
+
+[PAGE 3 END]
+
+Asset & Wealth Management
+
+Asset & Wealth Management provides investment services to help clients preserve and grow their financial assets and achieve their financial goals. We manage client assets across a broad range of investment strategies and asset classes, including equity, fixed income and alternative investments. Alternative investments primarily includes hedge funds, credit funds, private equity, real estate, currencies, commodities and asset allocation strategies.
+
+We also provide tailored wealth advisory services, primarily to ultra-high-net worth clients, operating globally and serving individuals, families, family offices, and foundations and endowments. We also raise deposits from consumers through Marcus by Goldman Sachs (Marcus).
+
+Asset & Wealth Management generates revenues from Management and other fees (the vast majority of revenues, consisting of asset-based fees on client assets managed), Incentive fees (based on a percentage of a fund's return exceeding specified benchmarks or thresholds), Private banking and lending (loans to wealth management clients, generally secured by real estate, securities, or other assets), and Investments (public and private equity securities, debt securities and loans related to corporate, real estate, and infrastructure assets).
+
+[PAGE 4 END]
+
+Platform Solutions
+
+Substantially all of the revenues in Platform Solutions are from activities related to issuing credit cards to and raising deposits from Apple Card customers and related to businesses that have been exited. In December 2025, we entered into an agreement to transition the Apple Card program to another issuer. The transition is expected to be completed in approximately 24 months. During 2025, we sold the General Motors (GM) credit card program to another issuer.
+
+Since 2023, we have narrowed our focus with respect to consumer-related activities by taking several actions, and the transition of the Apple Card program will substantially complete the narrowing of such focus.
+
+Business Continuity and Information Security
+
+Business continuity and information security, including cybersecurity, are high priorities for us, highlighted by cyber attacks against financial institutions, widespread operational disruptions arising from software updates or unavailability of third-party services, extreme weather events, and past pandemic disruption. Our Business Continuity & Technology Resilience Program has been developed to provide reasonable assurance of business continuity in the event of disruptions at our critical facilities or systems.
+
+[PAGE 5 END]
+
+Human Capital Management
+
+Our people are our greatest asset. As of December 2025, the average tenure of the members of our Management Committee was approximately 23 years, and that of all of our employees was approximately 6 years. In addition, nearly 45% of our partners were campus hires.
+
+During 2025, our people volunteered approximately 104,000 hours of service globally through Community TeamWorks, with approximately 20,000 employees partnering with approximately 700 nonprofit organizations on approximately 1,500 community projects.
+
+[PAGE 6 END]
+
+Wellness
+
+We provide a number of policies for our employees that support taking paid time away from the office, including a minimum of 20 weeks of paid parental leave and up to four weeks of paid family care leave. As of December 2025, over 1,500 employees were certified through our internationally recognized Mental Health First Aid program. Since launching a manager mental health training in 2024 to help support leaders globally, we have trained over 20,000 of our people.
+
+Global Reach and Strategic Locations
+
+As of December 2025, we had headcount of 47,400, offices in over 35 countries, and 50% of our headcount was based in the Americas, 20% in Europe, Middle East and Africa (EMEA) and 30% in Asia. Our employees come from over 190 countries and speak more than 175 languages. We have established key strategic locations including Bengaluru, Salt Lake City, Dallas, Singapore, Warsaw, Birmingham and Hyderabad. As of December 2025, 45% of our employees were working in strategic locations.
+
+[PAGE 7 END]
+
+Sustainability
+
+Our sustainability strategy focuses on two priorities: helping clients across industries decarbonize their businesses to support their transition to a low-carbon economy (Climate Transition) and advancing solutions that expand access, increase affordability, and drive outcomes to support sustainable economic growth (Inclusive Growth). In 2019, we announced a goal to deploy $750 billion in sustainable financing, investing and advisory activity by the beginning of 2030, which we have met.
+
+Competition
+
+The financial services industry and all of our businesses are intensely competitive, and we expect them to remain so. Our competitors include brokers and dealers, investment banking firms, commercial banks, credit card issuers, insurance companies, investment advisers, mutual funds, hedge funds, private equity funds, private credit funds, merchant banks and financial technology and other internet-based companies.
+
+[PAGE 8 END]
+
+We have faced, and expect to continue to face, pressure to retain market share by committing capital to businesses or transactions on terms that offer returns that may not be commensurate with their risks. Consolidation and convergence have significantly increased the capital base and geographic reach of some of our competitors and have also hastened the globalization of the securities and other financial services markets.
+
+A number of our businesses are subject to intense price competition. Efforts by our competitors to gain market share have resulted in pricing pressure in our investment banking, market-making, wealth management and asset management businesses. The increasing prevalence of passive investment strategies that typically have lower fees than other strategies we offer has affected the competitive and pricing dynamics for our asset management products and services.
+
+In some circumstances, our competitors may offer financial products that we do not offer and that our clients may prefer, including cryptocurrencies, stablecoins and other digital assets that we cannot or may choose not to provide.
+
+[PAGE 9 END]
+
+Regulation
+
+As a participant in the global financial services industry, we are subject to extensive regulation and supervision worldwide. Group Inc. is a BHC under the U.S. Bank Holding Company Act of 1956 and an FHC under the Gramm-Leach-Bliley Act of 1999, and is subject to supervision and examination by the FRB, which is our primary regulator.
+
+Our principal subsidiaries operating in the U.S. include GS Bank USA, Goldman Sachs & Co. LLC (GS&Co.), J. Aron & Company LLC (J. Aron) and Goldman Sachs Asset Management, L.P. GS Bank USA is our principal U.S. bank subsidiary and is supervised and regulated by the FRB, the FDIC, the New York State Department of Financial Services and the Consumer Financial Protection Bureau.
+
+[PAGE 10 END]
+
+Banking Supervision and Regulation
+
+The Basel Committee is the primary global standard setter for prudential bank regulation. We and GS Bank USA are subject to risk-based regulatory capital and leverage requirements calculated in accordance with FRB regulations (Capital Framework), largely based on the Basel Committee's Basel III framework. Under the U.S. federal bank regulatory agencies' tailoring framework, we and GS Bank USA are subject to "Category I" standards because we have been designated as a global systemically important bank (G-SIB).
+
+Risk-Based Capital Ratios. As Advanced approach banking organizations, we and GS Bank USA calculate risk-based capital ratios in accordance with both the Standardized and Advanced Capital Rules, which include minimum risk-based capital requirements and additional capital conservation buffer requirements that must be satisfied solely with Common Equity Tier 1 (CET1) capital. For Group Inc., the capital conservation buffer requirements consist of a 2.5% buffer, a stress capital buffer (SCB), a countercyclical buffer, and the G-SIB surcharge.
+
+[PAGE 11 END]
+
+The SCB is based on the results of the FRB's supervisory stress tests and our planned common stock dividends and can change significantly over time based on the results of the annual supervisory stress tests. In February 2026, the FRB announced that BHCs will continue to be subject to their current SCB requirements until they receive new SCB requirements in 2027. As a result, absent further action from the FRB, our current SCB will remain effective through September 30, 2027.
+
+[PAGE 12 END]
+
+Leverage Ratios. Under the Capital Framework, we and GS Bank USA are subject to Tier 1 leverage ratios and supplementary leverage ratios (SLRs) established by the FRB. In November 2025, the FRB adopted a rule to recalibrate the SLR buffer requirement applicable to G-SIBs by replacing the current 2% buffer with a buffer equal to 50% of their G-SIB surcharge. This rule becomes effective April 1, 2026 with early adoption permitted. We early adopted the final rule on January 1, 2026.
+
+Liquidity Ratios. The Basel Committee's framework for liquidity risk measurement requires banking organizations to measure their liquidity against the Liquidity Coverage Ratio (LCR) and the Net Stable Funding Ratio (NSFR). We and GS Bank USA are required to maintain a minimum LCR of 100% and are subject to the U.S. NSFR rule, which requires a minimum NSFR of 100%.
+
+[PAGE 13 END]
+
+Stress Tests and Capital Planning. The FRB's Comprehensive Capital Analysis and Review (CCAR) is designed to ensure that large BHCs, including us, have sufficient capital to permit continued operations during times of economic and financial stress. As required by the FRB, we perform an annual capital stress test and incorporate the results into an annual capital plan, which we submit to the FRB for review.
+
+[PAGE 14 END]
+
+Limitations on the Payment of Dividends. U.S. federal and state laws impose limitations on the payment of dividends by U.S. depository institutions, such as GS Bank USA. The amount of dividends that may be paid by GS Bank USA is limited to the lesser of the amounts calculated under a recent earnings test and an undivided profits test.
+
+Source of Strength. The Dodd-Frank Act requires BHCs to act as a source of strength to their U.S. bank subsidiaries and to commit capital and financial resources to support those subsidiaries.
+
+[PAGE 15 END]
+
+Recovery and Resolution Planning. We are required by the FRB and the FDIC to submit a periodic plan for our rapid and orderly resolution in the event of material financial distress or failure (resolution plan). We submitted our 2023 resolution plan, which was a full submission, in June 2023. In June 2025, we submitted our 2025 resolution plan, which was a targeted submission. Our next required submission is a full submission by July 1, 2027.
+
+[PAGE 16 END]
+
+GS Bank USA is required to provide a resolution plan to the FDIC. GS Bank USA's most recent resolution plan was submitted in December 2023. GS Bank USA's next required submission is due by July 1, 2026.
+
+[PAGE 17 END]
+
+TLAC. The FRB's TLAC rule establishes minimum Total Loss-Absorbing Capacity requirements and minimum requirements for eligible long-term debt. The CRD requires a non-E.U. group with more than 40 billion euros of assets in the E.U., such as us, to have an E.U. intermediate holding company if it has two or more of certain types of E.U. financial institution subsidiaries.
+
+[PAGE 18 END]
+
+Insolvency of a BHC or IDI. The Dodd-Frank Act created a resolution regime, Orderly Liquidation Authority (OLA), for BHCs and their U.S. affiliates that are systemically important. Under OLA, the FDIC may be appointed as receiver for the systemically important institution if regulators determine the institution is in default or in danger of default and its failure would have serious adverse effects on the U.S. financial system.
+
+[PAGE 19 END]
+
+Deposit Insurance. Deposits at GS Bank USA have the benefit of FDIC insurance up to the applicable limits. Prompt Corrective Action rules establish five capital categories for FDIC-insured banks: well-capitalized, adequately capitalized, undercapitalized, significantly undercapitalized and critically undercapitalized.
+
+[PAGE 20 END]
+
+Volcker Rule and Other Restrictions on Activities. The Volcker Rule prohibits "proprietary trading," but permits activities such as underwriting, market making and risk-mitigation hedging. The Volcker Rule limits the sponsorship of, and investment in, "covered funds" by banking entities, requiring us to limit our investment in each such fund to 3% or less of the fund's net asset value, and to limit our aggregate investment in all such funds to 3% or less of our Tier 1 capital.
+
+Digital Assets. In the U.S., the Guiding and Establishing National Innovation for U.S. Stablecoins (GENIUS) Act was enacted in July 2025, establishing a regulatory framework for payment stablecoins, their issuers and related service providers.
+
+[PAGE 21 END]

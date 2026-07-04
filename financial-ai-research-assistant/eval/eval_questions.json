@@ -1,0 +1,218 @@
+[
+  {
+    "question": "What was Goldman Sachs return on equity for 2025?",
+    "relevant": [
+      {
+        "doc_id": "gs_q4_2025_earnings_release",
+        "citation_label": "Page 1"
+      }
+    ]
+  },
+  {
+    "question": "What were Goldman Sachs full year net revenues and net earnings for 2025?",
+    "relevant": [
+      {
+        "doc_id": "gs_q4_2025_earnings_release",
+        "citation_label": "Page 1"
+      }
+    ]
+  },
+  {
+    "question": "What did the CEO say about the firm's strategy and 2026 outlook?",
+    "relevant": [
+      {
+        "doc_id": "gs_q4_2025_earnings_release",
+        "citation_label": "Page 1"
+      }
+    ]
+  },
+  {
+    "question": "What are Goldman Sachs three business segments?",
+    "relevant": [
+      {
+        "doc_id": "gs_10k_2025_business_and_regulation",
+        "citation_label": "Page 1"
+      }
+    ]
+  },
+  {
+    "question": "What is the Marquee platform and what does it provide to institutional investors?",
+    "relevant": [
+      {
+        "doc_id": "gs_10k_2025_business_and_regulation",
+        "citation_label": "Page 2"
+      }
+    ]
+  },
+  {
+    "question": "What kinds of activities generate revenue in Global Banking and Markets, including FICC and Equities?",
+    "relevant": [
+      {
+        "doc_id": "gs_10k_2025_business_and_regulation",
+        "citation_label": "Page 3"
+      }
+    ]
+  },
+  {
+    "question": "What is Marcus by Goldman Sachs and what does Asset and Wealth Management do?",
+    "relevant": [
+      {
+        "doc_id": "gs_10k_2025_business_and_regulation",
+        "citation_label": "Page 4"
+      }
+    ]
+  },
+  {
+    "question": "What happened with the Apple Card and General Motors credit card programs?",
+    "relevant": [
+      {
+        "doc_id": "gs_10k_2025_business_and_regulation",
+        "citation_label": "Page 5"
+      }
+    ]
+  },
+  {
+    "question": "What is the average tenure of Goldman Sachs employees and management committee members?",
+    "relevant": [
+      {
+        "doc_id": "gs_10k_2025_business_and_regulation",
+        "citation_label": "Page 6"
+      }
+    ]
+  },
+  {
+    "question": "How many countries does Goldman Sachs have offices in and how is headcount split geographically?",
+    "relevant": [
+      {
+        "doc_id": "gs_10k_2025_business_and_regulation",
+        "citation_label": "Page 7"
+      }
+    ]
+  },
+  {
+    "question": "What is Goldman Sachs sustainable financing goal and did it meet it?",
+    "relevant": [
+      {
+        "doc_id": "gs_10k_2025_business_and_regulation",
+        "citation_label": "Page 8"
+      }
+    ]
+  },
+  {
+    "question": "Who is Goldman Sachs primary regulator and what type of company is Group Inc?",
+    "relevant": [
+      {
+        "doc_id": "gs_10k_2025_business_and_regulation",
+        "citation_label": "Page 10"
+      }
+    ]
+  },
+  {
+    "question": "What is the stress capital buffer and how long will the current one remain in effect?",
+    "relevant": [
+      {
+        "doc_id": "gs_10k_2025_business_and_regulation",
+        "citation_label": "Page 12"
+      }
+    ]
+  },
+  {
+    "question": "What change did the FRB make to the supplementary leverage ratio buffer in November 2025?",
+    "relevant": [
+      {
+        "doc_id": "gs_10k_2025_business_and_regulation",
+        "citation_label": "Page 13"
+      }
+    ]
+  },
+  {
+    "question": "What is the Volcker Rule and what limits does it place on investing in covered funds?",
+    "relevant": [
+      {
+        "doc_id": "gs_10k_2025_business_and_regulation",
+        "citation_label": "Page 21"
+      }
+    ]
+  },
+  {
+    "question": "What was the base case DCF implied value per share for Goldman Sachs?",
+    "relevant": [
+      {
+        "doc_id": "own_research_valuation_memo",
+        "citation_label": "Section: 4. DCF and Reverse DCF (see `03_DCF_and_Reverse_DCF.xlsx`)"
+      }
+    ]
+  },
+  {
+    "question": "What did the reverse DCF analysis find about what growth rate the market is pricing in?",
+    "relevant": [
+      {
+        "doc_id": "own_research_valuation_memo",
+        "citation_label": "Section: 4. DCF and Reverse DCF (see `03_DCF_and_Reverse_DCF.xlsx`)"
+      }
+    ]
+  },
+  {
+    "question": "What comparable companies were used in the peer trading comps analysis?",
+    "relevant": [
+      {
+        "doc_id": "own_research_valuation_memo",
+        "citation_label": "Section: 6. Comparable Company Analysis (see `04_Comparable_Company_Analysis.xlsx`)"
+      }
+    ]
+  },
+  {
+    "question": "What did the Monte Carlo simulation find about the probability of the DCF implied price exceeding the market price?",
+    "relevant": [
+      {
+        "doc_id": "own_research_valuation_memo",
+        "citation_label": "Section: 7. Validation & Reproducibility (see `scripts/`)"
+      }
+    ]
+  },
+  {
+    "question": "What dataset was used to train the credit default model?",
+    "relevant": [
+      {
+        "doc_id": "own_research_model_card",
+        "citation_label": "Section: Training data"
+      }
+    ]
+  },
+  {
+    "question": "Which demographic columns were excluded from the credit default model and why?",
+    "relevant": [
+      {
+        "doc_id": "own_research_model_card",
+        "citation_label": "Section: The single most important design decision in this model"
+      }
+    ]
+  },
+  {
+    "question": "What was the ROC-AUC and PR-AUC of the gradient boosting model compared to logistic regression?",
+    "relevant": [
+      {
+        "doc_id": "own_research_model_card",
+        "citation_label": "Section: Model performance"
+      }
+    ]
+  },
+  {
+    "question": "What fairness testing finding was reported regarding education level?",
+    "relevant": [
+      {
+        "doc_id": "own_research_model_card",
+        "citation_label": "Section: Fairness testing"
+      }
+    ]
+  },
+  {
+    "question": "What calibration method was selected for the credit default model and what was the Brier score improvement?",
+    "relevant": [
+      {
+        "doc_id": "own_research_model_card",
+        "citation_label": "Section: Probability calibration"
+      }
+    ]
+  }
+]
